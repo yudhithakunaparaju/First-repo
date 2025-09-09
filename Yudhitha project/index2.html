@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css"/>
+    <style>*{
+  margin: 0;
+  padding: 0;
+  font-family: 'Times New Roman', Times, serif;
+  box-sizing: border-box;
+}
+body{
+    background: #f9f9f9;
+    color: #333;
+}
+.navbar{
+    display: flex;
+    flex-wrap: wrap;
+    background: #111;
+    padding: 1rem 2rem;
+    justify-content: space-between;
+    align-items: center;
+    border-radius: 20px 20px 0px 0px;
+    color: #fff;
+    position: sticky;
+    z-index: 1000;
+}
+.logo{font: size 1.4em; 
+      font-weight: bold;
+      color: orange;
+}
+
+.nav-links{
+    text-decoration: none;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1.2rem;
+    list-style:none ;
+}
+.nav-links a{
+    text-decoration: none;
+    color: #fff;
+    border-radius: 4px;
+    padding: 0.4rem 0.8rem;
+}
+.nav
+.nav-icons{
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+.search-bar{
+    padding: 6px 10px;
+    border:0;
+    border-radius: 5px;
+}
+.btn{
+    background: #ff9800;
+    color-scheme: #fff;
+    padding: 6px 12px;
+    text-decoration: none;
+    border-radius: 4px;
+    transition: 0.5s;
+}
+.btn:hover{
+    background: #b26b00;
+}
+.cart-icon{
+    font-size: 1.3rem;
+    color:#fff;
+    text-decoration: none;
+}
+
+.top-banner{
+    height: 80vh;
+    background-image: url(shopping1\ .jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #fff;
+    padding: 20px;
+}
+.banner-text{
+    background: rgba(0,0,0,0.4);
+    padding: 30px;
+    border-radius: 10px;
+    backdrop-filter: blur(10px);
+}
+
+.banner-text h1{
+    font-size: 2.5rem;
+    margin-top: 10px;
+}
+.banner-text p{
+    font-size: 1.1rem;
+    margin-bottom: 20px;
+}
+
+.banner-btn{
+    font-size: 1rem;
+    padding: 10px 20px;
+}
+footer {
+    background: #333;
+    color: #fff;
+    margin-top: 50px;
+    border-radius: 0px 0px 20px 20px;
+    justify-content: center;
+    text-align: center;
+
+}
+
+.footer-content{
+display: flex;
+flex-wrap: wrap;
+align-items: center;
+} 
+
+.product-box{
+ display: grid;
+ grid-template-columns: repeat(auto-fit,minmax(220px,1fr));
+ gap: 25px;
+}
+
+.product-card{
+    background: #fff;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0px 3px 6px rgba(0,0,0,0.3);
+    transition: 0.3s;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+.product-card:hover{
+    transform: translateY(-5px);
+}
+
+.product-card{
+    width: 100%;
+    border-radius: 10px;
+    margin-bottom: 15px;
+}
+
+.product-card h3{
+    font-size: 1.2rem;
+    margin-bottom: 10px;
+}
+
+</style>
+</head>
+<body>
+    <header class="navbar">
+        <div class="logo">Ecom</div>
+         <nav>
+           <ul class="nav-links">
+              <li><a href="">Home</a></li>
+              <li><a href="">Products</a></li>
+              <li><a href="">About</a></li>
+              <li><a href="">Contact</a></li>
+           </ul>
+            </nav>
+           <div class="nav-icons">
+            <input type="text" placeholder="search products...
+            🔍" class="search-bar"/>
+            <a href="" class="btn">Login</a>
+            <a href="" class="cart-icon">🛒</a>
+           </div>
+        
+    </header>
+    <section class="top-banner">
+     <div class="banner-text">
+        <h1>Welcome to Ecom Shopping</h1>
+        <p>One stop to explore all your fashion needs</p>
+        <a href="" class="btn banner-btn">Start Shopping</a>
+     </div>
+    </section>
+    <section>
+        <h2>Featured Products</h2>
+        <div class="product-box">
+            <div class="product-card">
+            <img src="" alt="product 1" />
+              <h3>Python Book</h3>
+              <p>$200</p>
+              <a href="" class="btn">View</a>
+            </div>
+             <div class="product-box">
+            <div class="product-card">
+            <img src="" alt="product 2" />
+              <h3>Thermodynamics</h3>
+              <p>$220</p>
+              <a href="" class="btn">View</a>
+            </div>
+             <div class="product-box">
+            <div class="product-card">
+            <img src="" alt="product 3" />
+              <h3>Vector Algebra</h3>
+              <p>$300</p>
+              <a href="" class="btn">View</a>
+            </div>
+        </div>
+    </section>
+    <footer class="footer-content">
+        <p>&copy;2025 Ecom . All right reserved.</p>
+    </footer>
+</body>
+</html>
